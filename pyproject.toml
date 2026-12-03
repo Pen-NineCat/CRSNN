@@ -1,0 +1,22 @@
+[project]
+name = "nsan"
+version = "0.1.0"
+description = "Chemical-field recurrent spiking neural network experiments"
+requires-python = ">=3.10,<3.11"
+dependencies = [
+    "matplotlib==3.10.9",
+    "numpy==2.2.6",
+    "torch==2.14.1+cu132",
+]
+
+[tool.uv]
+package = false
+environments = ["sys_platform == 'win32' and platform_machine == 'AMD64'"]
+
+[tool.uv.sources]
+torch = { index = "pytorch-cu132" }
+
+[[tool.uv.index]]
+name = "pytorch-cu132"
+url = "https://download.pytorch.org/whl/cu132"
+explicit = true
