@@ -364,3 +364,6 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+
+# The binary and JSON result files from the experiment—please check out the experiment results through a markdown document, not these files.
+results/
