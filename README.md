@@ -23,7 +23,7 @@ Prepare your uv environment, and use the following command to resolve dependenci
 uv sync
 ```
 
-You can see [UV GitHub]([astral-sh/uv: An extremely fast Python package and project manager, written in Rust.](https://github.com/astral-sh/uv)) for more information.
+You can see [UV GitHub](https://github.com/astral-sh/uv) for more information.
 
 ### Reproducible
 
